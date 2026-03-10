@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /pages/admin.html
+Disallow: /admin
+
+Sitemap: https://eliterefurb.in/sitemap.xml
